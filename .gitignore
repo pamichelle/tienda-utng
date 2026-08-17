@@ -1,0 +1,14 @@
+# Java
+*.class
+
+# IntelliJ IDEA
+.idea/
+
+# Maven
+target/
+
+# Archivos de configuración
+*.properties
+
+# Logs
+*.log
